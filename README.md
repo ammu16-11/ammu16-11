@@ -29,10 +29,4 @@ Always open to learning new things, exploring ideas, and connecting with fellow 
 
 <p align="left">
   <a href="https://www.linkedin.com/in/amulya-a-g-2203a06y" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/ammu16-11" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
-<img width="1912" height="1078" alt="image" src="https://github.com/user-attachments/assets/1065ea7f-921d-43e3-a933-e8c2ed1af16e" />
+    <img src="
